@@ -2,7 +2,7 @@
 
 **Principal Architect @ FinTech, India** — enterprise architecture, cloud-native modernization, Agentic AI.
 
-22+ years architecting and delivering enterprise systems across banking, financial services, airlines and IT consulting — the last 14 at BNP Paribas, modernizing legacy platforms into cloud-native architectures, driving microservices adoption across CIB 2S, and leading R&D into Generative and Agentic AI.
+22+ years architecting and delivering enterprise systems across banking, financial services, airlines and IT consulting, modernizing legacy platforms into cloud-native architectures, driving microservices adoption across CIB 2S, and leading R&D into Generative and Agentic AI.
 
 - Built a reusable framework (SSO, cryptography, i18n, API-first UI utilities) that saved ~25% development effort across Bank
 - Modernized legacy systems into cloud-native architectures on AWS and IBM Cloud — 30–40% efficiency gain, 30% lower operating cost
