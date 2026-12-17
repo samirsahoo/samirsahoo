@@ -15,14 +15,13 @@
 | --- | --- |
 | [**wayfinder-migration-advisor**](https://github.com/samirsahoo/wayfinder-migration-advisor) | Agentic AI advisor for cloud migration planning — five LangGraph agents producing a phased roadmap, with a human approval gate that actually blocks |
 | [**traceflow-lite**](https://github.com/samirsahoo/traceflow-lite) | OpenTelemetry-native observability starter for Spring Boot on Kubernetes/OpenShift — one dependency, zero instrumentation code |
-| [**design-patterns-hub**](https://github.com/samirsahoo/design-patterns-hub) | Static handbook on Java, the 23 GoF patterns, SOLID, DDD, Hexagonal Architecture and system design — every code example compiled and tested in CI |
 | [**fifteen-factor-order-service**](https://github.com/samirsahoo/fifteen-factor-order-service) | The 15-Factor cloud-native methodology as one runnable order service — each factor a line of code you can point at |
 | [**fintech-modernization-demo**](https://github.com/samirsahoo/fintech-modernization-demo) | Legacy-to-cloud-native FinTech modernization patterns, as code you can run and break |
 | [**spring-data-pipeline**](https://github.com/samirsahoo/spring-data-pipeline) | Sample data pipeline for the Spring ecosystem |
 
 ### Reference hubs
 
-[Enterprise AI](https://samirsahoo.github.io/enterprise-ai/) · [Cloud Native](https://samirsahoo.github.io/cloud-native/) · [Data Pipeline](https://samirsahoo.github.io/data-pipeline/) · [Data Security](https://samirsahoo.github.io/data-security/)
+[Enterprise AI](https://samirsahoo.github.io/enterprise-ai/) · [Cloud Native](https://samirsahoo.github.io/cloud-native/) · [Data Security](https://samirsahoo.github.io/data-security/) · [System Design](https://samirsahoo.github.io/system-design/) · [ML System Design](https://samirsahoo.github.io/ml-system-design/) · [Coding Patterns](https://samirsahoo.github.io/coding-patterns/) · [Data Pipeline](https://samirsahoo.github.io/data-pipeline/)
 
 ### Toolbox
 
