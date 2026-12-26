@@ -2,11 +2,11 @@
 
 **Principal Architect @ FinTech, India** — enterprise architecture, cloud-native modernization, Agentic AI.
 
-22+ years architecting and delivering enterprise systems across banking, financial services, airlines and IT consulting, modernizing legacy platforms into cloud-native architectures, driving microservices adoption across CIB 2S, and leading R&D into Generative and Agentic AI.
+22+ years architecting and delivering enterprise systems across banking, financial services, airlines and IT consulting, modernizing legacy platforms into cloud-native architectures, driving microservices adoption across a global bank's corporate and institutional banking technology, and leading R&D into Generative and Agentic AI.
 
 - Built a reusable framework (SSO, cryptography, i18n, API-first UI utilities) that saved ~25% development effort across Bank
 - Modernized legacy systems into cloud-native architectures on AWS and IBM Cloud — 30–40% efficiency gain, 30% lower operating cost
-- Led AI-driven initiatives in fraud detection and predictive analytics; built internal platforms ReachPeople, SmartHire, IRIS2eMA and DataAnalyzer
+- Led AI-driven initiatives in fraud detection and predictive analytics; built four internal platforms
 - TechTalk speaker on Cloud-Native, Microservices, DDD, Kubernetes and Generative AI & Agentic AI
 
 ### What I build here
